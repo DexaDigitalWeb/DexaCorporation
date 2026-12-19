@@ -6,13 +6,13 @@
     <meta name="description" content="DEXA CORPORATION - Desarrollo, publicación e inversión en videojuegos. Creamos mundos. Inspiramos generaciones.">
     <meta name="theme-color" content="#050505">
     <title>DEXA CORPORATION | We Create Worlds. We Inspire Generations.</title>
-    
+
     <style>
         /* ============================================
            DEXA CORPORATION - Sitio Web Oficial
            Paleta: #050505, #007BFF, #00BFFF, #C0C0C0, #FFFFFF
            ============================================ */
-        
+
         :root {
             --negro: #050505;
             --azul-electrico: #007BFF;
@@ -443,6 +443,299 @@
             line-height: 1.6;
         }
 
+        /* ---------- Sección NATD (Nuevo) ---------- */
+        .natd {
+            background: linear-gradient(to bottom, var(--gris-oscuro), var(--negro));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .natd::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(ellipse at top, rgba(0, 123, 255, 0.1) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .natd-header {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .natd-badge {
+            display: inline-block;
+            padding: 10px 25px;
+            background: var(--gradiente-azul);
+            color: var(--blanco);
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            border-radius: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 0 30px rgba(0, 123, 255, 0.4);
+        }
+
+        .natd-titulo {
+            font-size: 3.5rem;
+            font-weight: 900;
+            letter-spacing: 4px;
+            margin-bottom: 15px;
+            line-height: 1.1;
+        }
+
+        .natd-abreviatura {
+            font-size: 1.5rem;
+            color: var(--azul-brillante);
+            letter-spacing: 8px;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .natd-descripcion {
+            max-width: 800px;
+            margin: 0 auto;
+            color: var(--plateado);
+            font-size: 1.15rem;
+            line-height: 1.9;
+        }
+
+        .natd-portada {
+            width: 100%;
+            max-width: 600px;
+            height: 350px;
+            margin: 50px auto;
+            background: rgba(0, 123, 255, 0.05);
+            border: 2px dashed var(--azul-electrico);
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 2;
+            transition: all 0.3s ease;
+        }
+
+        .natd-portada:hover {
+            border-color: var(--azul-brillante);
+            background: rgba(0, 123, 255, 0.08);
+            box-shadow: 0 0 40px rgba(0, 123, 255, 0.2);
+        }
+
+        .natd-portada-icono {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            opacity: 0.6;
+        }
+
+        .natd-portada-texto {
+            color: var(--plateado);
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+
+        .natd-portada-subtexto {
+            color: var(--azul-brillante);
+            font-size: 0.9rem;
+            margin-top: 10px;
+            letter-spacing: 1px;
+        }
+
+        .natd-info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .natd-info-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--gris-borde);
+            border-radius: 16px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .natd-info-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: var(--gradiente-azul);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .natd-info-card:hover {
+            transform: translateY(-8px);
+            background: rgba(0, 123, 255, 0.08);
+            border-color: var(--azul-electrico);
+            box-shadow: 0 15px 40px rgba(0, 123, 255, 0.15);
+        }
+
+        .natd-info-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .natd-info-numero {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: var(--azul-brillante);
+            margin-bottom: 15px;
+            line-height: 1;
+        }
+
+        .natd-info-titulo {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--blanco);
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .natd-info-descripcion {
+            color: var(--plateado);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .natd-caracteristicas {
+            margin-top: 60px;
+            background: rgba(0, 123, 255, 0.05);
+            border: 1px solid var(--azul-electrico);
+            border-radius: 20px;
+            padding: 50px 40px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .natd-caracteristicas-titulo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--blanco);
+            letter-spacing: 2px;
+        }
+
+        .natd-caracteristicas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .natd-caracteristica {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 12px;
+            border: 1px solid var(--gris-borde);
+            transition: all 0.3s ease;
+        }
+
+        .natd-caracteristica:hover {
+            background: rgba(0, 123, 255, 0.1);
+            border-color: var(--azul-brillante);
+        }
+
+        .natd-caracteristica-icono {
+            font-size: 2.5rem;
+            flex-shrink: 0;
+        }
+
+        .natd-caracteristica-contenido h4 {
+            font-size: 1.15rem;
+            color: var(--blanco);
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .natd-caracteristica-contenido p {
+            color: var(--plateado);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .natd-footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .natd-footer-texto {
+            font-size: 1.3rem;
+            color: var(--azul-brillante);
+            font-weight: 600;
+            letter-spacing: 2px;
+            font-style: italic;
+        }
+
+        .natd-desarrollador {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 30px;
+            padding: 20px 35px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--gris-borde);
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+
+        .natd-desarrollador:hover {
+            border-color: var(--azul-electrico);
+            background: rgba(0, 123, 255, 0.08);
+        }
+
+        .natd-desarrollador-icono {
+            width: 50px;
+            height: 50px;
+            background: var(--gradiente-azul);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.3rem;
+            color: var(--negro);
+        }
+
+        .natd-desarrollador-info {
+            text-align: left;
+        }
+
+        .natd-desarrollador-label {
+            font-size: 0.85rem;
+            color: var(--plateado);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .natd-desarrollador-nombre {
+            font-size: 1.2rem;
+            color: var(--blanco);
+            font-weight: 700;
+        }
+
         /* ---------- Sección Sobre Nosotros ---------- */
         .nosotros {
             background: var(--negro);
@@ -745,6 +1038,209 @@
                 margin-left: 0;
                 margin-top: 15px;
             }
+
+            .natd-titulo {
+                font-size: 2.5rem;
+                letter-spacing: 2px;
+            }
+
+            .natd-abreviatura {
+                font-size: 1.2rem;
+                letter-spacing: 5px;
+            }
+
+            .natd-portada {
+                height: 280px;
+            }
+
+            .natd-info-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .natd-caracteristicas {
+                padding: 40px 25px;
+            }
+
+            .natd-caracteristicas-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .natd-desarrollador {
+                flex-direction: column;
+                text-align: center;
+                padding: 25px;
+            }
+
+            .natd-desarrollador-info {
+                text-align: center;
+            }
+        }
+
+
+        /* ---------- Estilos para portada y personajes NATD ---------- */
+        .natd-portada-container {
+            width: 100%;
+            max-width: 900px;
+            margin: 50px auto;
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 123, 255, 0.3);
+            border: 2px solid var(--azul-electrico);
+            z-index: 2;
+        }
+
+        .natd-portada-imagen {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .natd-portada-container:hover .natd-portada-imagen {
+            transform: scale(1.02);
+        }
+
+        .natd-portada-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 30px;
+            background: linear-gradient(to top, rgba(5, 5, 5, 0.9), transparent);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+        }
+
+        .natd-portada-caption {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: 4px;
+            color: var(--blanco);
+            text-transform: uppercase;
+        }
+
+
+        /* ---------- Video de presentación NATD ---------- */
+        .natd-video-section {
+            max-width: 1000px;
+            margin: 60px auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .natd-video-container {
+            width: 100%;
+            overflow: hidden;
+            border-radius: 18px;
+            border: 2px solid var(--azul-electrico);
+            background: #050914;
+            box-shadow: 0 18px 50px rgba(0, 123, 255, 0.22);
+        }
+
+        .natd-video {
+            display: block;
+            width: 100%;
+            max-height: 560px;
+            background: #050914;
+        }
+
+        .natd-personajes-section {
+            margin-top: 60px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .natd-personajes-titulo {
+            font-size: 2rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--blanco);
+            letter-spacing: 3px;
+        }
+
+        .natd-personajes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .natd-personaje-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--gris-borde);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .natd-personaje-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--azul-electrico);
+            box-shadow: 0 20px 40px rgba(0, 123, 255, 0.2);
+        }
+
+        .natd-personaje-imagen {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+        }
+
+        .natd-personaje-info {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .natd-personaje-info h4 {
+            font-size: 1.3rem;
+            color: var(--azul-brillante);
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            font-weight: 800;
+        }
+
+        .natd-personaje-info p {
+            color: var(--plateado);
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 968px) {
+            .natd-portada-container {
+                margin: 30px auto;
+            }
+
+            .natd-portada-caption {
+                font-size: 1.2rem;
+            }
+
+            .natd-personajes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .natd-personaje-imagen {
+                height: 180px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .natd-portada-caption {
+                font-size: 1rem;
+                letter-spacing: 2px;
+            }
+
+            .natd-personajes-titulo {
+                font-size: 1.5rem;
+            }
+
+            .natd-personaje-imagen {
+                height: 150px;
+            }
         }
 
         @media (max-width: 480px) {
@@ -769,6 +1265,49 @@
                 padding: 15px 35px;
                 font-size: 0.9rem;
             }
+
+            .natd-titulo {
+                font-size: 1.8rem;
+            }
+
+            .natd-abreviatura {
+                font-size: 1rem;
+                letter-spacing: 3px;
+            }
+
+            .natd-descripcion {
+                font-size: 1rem;
+            }
+
+            .natd-portada {
+                height: 220px;
+                margin: 30px auto;
+            }
+
+            .natd-portada-icono {
+                font-size: 3rem;
+            }
+
+            .natd-info-card {
+                padding: 30px 20px;
+            }
+
+            .natd-info-numero {
+                font-size: 2.5rem;
+            }
+
+            .natd-caracteristicas {
+                padding: 30px 20px;
+            }
+
+            .natd-caracteristica {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .natd-footer-texto {
+                font-size: 1.1rem;
+            }
         }
     </style>
 </head>
@@ -781,7 +1320,7 @@
                 <div class="logo-icono">D</div>
                 <div class="logo-texto">DEXA<span>CORP</span></div>
             </a>
-            
+
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#juegos">Juegos</a></li>
@@ -833,18 +1372,162 @@
                     <h3 class="proximamente-texto">PRÓXIMAMENTE</h3>
                     <p>Nuestro universo está en construcción.</p>
                 </div>
-                
+
                 <div class="juego-card animado retraso-1">
                     <span class="proximamente-icono">🌌</span>
                     <h3 class="proximamente-texto">PRÓXIMAMENTE</h3>
                     <p>Estamos trabajando para dar vida a nuevas experiencias.</p>
                 </div>
-                
+
                 <div class="juego-card animado retraso-2">
                     <span class="proximamente-icono">🚀</span>
                     <h3 class="proximamente-texto">PRÓXIMAMENTE</h3>
                     <p>Muy pronto conocerás nuestros primeros proyectos.</p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ NEWER ASCENT TO DIVINITY (NATD) ============ -->
+    <section class="section natd" id="natd">
+        <div class="container">
+            <div class="natd-header">
+                <div class="natd-badge animado">PRIMER TÍTULO OFICIAL</div>
+                <h2 class="natd-titulo animado retraso-1">NEWER ASCENT <span class="texto-gradiente">TO DIVINITY</span></h2>
+                <p class="natd-abreviatura animado retraso-2">N A T D</p>
+                <p class="natd-descripcion animado retraso-3">
+                    Newer Ascent to Divinity (NATD) es un videojuego que comienza a construir su propio universo, 
+                    ofreciendo una primera experiencia llena de posibilidades. En su primera versión, los jugadores 
+                    podrán disfrutar de 3 personajes jugables, el primer capítulo del modo historia y una pequeña 
+                    zona de exploración. Esta primera versión representa el punto de partida de un proyecto 
+                    con mucho potencial, que busca seguir creciendo y expandiendo su universo con futuras actualizaciones.
+                </p>
+            </div>
+
+            <!-- Portada oficial del juego -->
+            <div class="natd-portada-container animado retraso-2">
+                <img src="IMG-20261218-WA0073.jpg" alt="Newer Ascent to Divinity - Portada Oficial" class="natd-portada-imagen">
+                <div class="natd-portada-overlay">
+                    <p class="natd-portada-caption">NEWER ASCENT TO DIVINITY</p>
+                </div>
+            </div>
+
+            <!-- Tráiler / video de presentación -->
+            <div class="natd-video-section animado">
+                <h3 class="natd-personajes-titulo">VIDEO DE PRESENTACIÓN</h3>
+                <div class="natd-video-container">
+                    <video class="natd-video" controls preload="metadata" playsinline poster="IMG-20261218-WA0073.jpg">
+                        <source src="VID-20261218-WA0068.mp4" type="video/mp4">
+                        Tu navegador no admite la reproducción de este video.
+                    </video>
+                </div>
+            </div>
+
+            <!-- Galería de personajes -->
+            <div class="natd-personajes-section animado">
+                <h3 class="natd-personajes-titulo">PERSONAJES JUGABLES</h3>
+                <div class="natd-personajes-grid">
+                    <div class="natd-personaje-card">
+                        <img src="IMG-20261218-WA0037.jpg" alt="Personaje 1 - Newer" class="natd-personaje-imagen">
+                        <div class="natd-personaje-info">
+                            <h4>NEWER</h4>
+                            <p>Elemento: Agua | Clase: Asistente</p>
+                        </div>
+                    </div>
+                    <div class="natd-personaje-card">
+                        <img src="IMG-20261218-WA0035.jpg" alt="Personaje 2" class="natd-personaje-imagen">
+                        <div class="natd-personaje-info">
+                            <h4>PERSONAJE 2</h4>
+                            <p>Próximamente más información</p>
+                        </div>
+                    </div>
+                    <div class="natd-personaje-card">
+                        <img src="IMG-20261218-WA0069.jpg" alt="Personaje 3" class="natd-personaje-imagen">
+                        <div class="natd-personaje-info">
+                            <h4>PERSONAJE 3</h4>
+                            <p>Próximamente más información</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Características principales -->
+            <div class="natd-info-grid">
+                <div class="natd-info-card animado">
+                    <div class="natd-info-numero">3</div>
+                    <h3 class="natd-info-titulo">PERSONAJES JUGABLES</h3>
+                    <p class="natd-info-descripcion">
+                        Diferentes personajes que permitirán experimentar distintas formas de jugar.
+                    </p>
+                </div>
+
+                <div class="natd-info-card animado retraso-1">
+                    <div class="natd-info-numero">1</div>
+                    <h3 class="natd-info-titulo">CAPÍTULO DE HISTORIA</h3>
+                    <p class="natd-info-descripcion">
+                        El comienzo de una aventura que permitirá descubrir los primeros acontecimientos de su universo.
+                    </p>
+                </div>
+
+                <div class="natd-info-card animado retraso-2">
+                    <div class="natd-info-numero">🗺️</div>
+                    <h3 class="natd-info-titulo">ZONA DE EXPLORACIÓN</h3>
+                    <p class="natd-info-descripcion">
+                        Un entorno inicial donde los jugadores podrán recorrer, descubrir lugares y comenzar a conocer el mundo del juego.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Detalles adicionales -->
+            <div class="natd-caracteristicas animado">
+                <h3 class="natd-caracteristicas-titulo">PRIMERA VERSIÓN - CONTENIDO INICIAL</h3>
+                <div class="natd-caracteristicas-grid">
+                    <div class="natd-caracteristica">
+                        <span class="natd-caracteristica-icono">👥</span>
+                        <div class="natd-caracteristica-contenido">
+                            <h4>Diversidad de Gameplay</h4>
+                            <p>Cada personaje ofrece una experiencia única con mecánicas y estilos de juego distintos.</p>
+                        </div>
+                    </div>
+
+                    <div class="natd-caracteristica">
+                        <span class="natd-caracteristica-icono">📖</span>
+                        <div class="natd-caracteristica-contenido">
+                            <h4>Narrativa Inmersiva</h4>
+                            <p>El primer capítulo introduce los fundamentos de una historia épica que continuará expandiéndose.</p>
+                        </div>
+                    </div>
+
+                    <div class="natd-caracteristica">
+                        <span class="natd-caracteristica-icono">🌍</span>
+                        <div class="natd-caracteristica-contenido">
+                            <h4>Mundo Viviente</h4>
+                            <p>Explora un entorno inicial diseñado para descubrir los secretos y lugares del universo de NATD.</p>
+                        </div>
+                    </div>
+
+                    <div class="natd-caracteristica">
+                        <span class="natd-caracteristica-icono">⚡</span>
+                        <div class="natd-caracteristica-contenido">
+                            <h4>Base para el Futuro</h4>
+                            <p>Esta versión inicial es el fundamento sobre el cual se construirán futuras actualizaciones y expansiones.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Información del desarrollador -->
+            <div class="natd-desarrollador animado">
+                <div class="natd-desarrollador-icono">Z</div>
+                <div class="natd-desarrollador-info">
+                    <p class="natd-desarrollador-label">Desarrollado por</p>
+                    <p class="natd-desarrollador-nombre">Daniel "Zapato"</p>
+                </div>
+            </div>
+
+            <!-- Texto final obligatorio -->
+            <div class="natd-footer animado">
+                <p class="natd-footer-texto">"Más información en un futuro."</p>
             </div>
         </div>
     </section>
@@ -870,7 +1553,7 @@
                         hasta el apoyo a estudios independientes, construyendo un ecosistema completo 
                         para la industria del entretenimiento digital.
                     </p>
-                    
+
                     <ul class="nosotros-lista">
                         <li>Crear videojuegos originales e innovadores</li>
                         <li>Desarrollar videojuegos para otras empresas</li>
@@ -994,7 +1677,7 @@
         <div class="container">
             <div class="footer-logo">DEXA<span class="texto-gradiente">CORPORATION</span></div>
             <p class="footer-lema">WE CREATE WORLDS. WE INSPIRE GENERATIONS.</p>
-            
+
             <div class="footer-nav">
                 <a href="#inicio">Inicio</a>
                 <a href="#juegos">Juegos</a>
@@ -1002,7 +1685,7 @@
                 <a href="#divisiones">Divisiones</a>
                 <a href="#contacto">Contacto</a>
             </div>
-            
+
             <p class="footer-copy">
                 &copy; 2026 DEXA CORPORATION. Todos los derechos reservados. 
                 Sitio en construcción.
@@ -1034,7 +1717,7 @@
 
         // ----- Efecto de scroll en la navbar -----
         const navbar = document.getElementById('navbar');
-        
+
         window.addEventListener('scroll', () => {
             if (window.scrollY > 50) {
                 navbar.classList.add('scrolled');
